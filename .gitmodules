@@ -11,14 +11,14 @@
 [submodule "gadget2"]
 	path = gadget2
 	url = https://github.com/gadget-framework/gadget2
-	branch = *release
+	branch = v2.3.5
 [submodule "gadget2to3"]
 	path = gadget2to3
 	url = https://github.com/gadget-framework/gadget2to3
 [submodule "gadget3"]
 	path = gadget3
 	url = https://github.com/gadget-framework/gadget3
-	branch = *release
+	branch = v1.1-0
 [submodule "gadgetplots"]
 	path = gadgetplots
 	url = https://github.com/gadget-framework/gadgetplots
@@ -28,4 +28,4 @@
 [submodule "mfdb"]
 	path = mfdb
 	url = https://github.com/gadget-framework/mfdb
-	branch = *release
+	branch = v7.4-0
