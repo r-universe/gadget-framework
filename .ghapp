@@ -1,0 +1,10 @@
+{
+  "id": 187939596,
+  "created_at": "2026-12-01T16:55:01.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["gadget-framework.r-universe.dev"]
+}
