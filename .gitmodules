@@ -1,7 +1,31 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
+	url = https://github.com/gadget-framework/gadget-framework.r-universe.dev
 	branch = HEAD
+[submodule "Rgadget"]
+	path = Rgadget
+	url = https://github.com/gadget-framework/rgadget
+[submodule "g3experiments"]
+	path = g3experiments
+	url = https://github.com/gadget-framework/g3experiments
+[submodule "gadget2"]
+	path = gadget2
+	url = https://github.com/gadget-framework/gadget2
+	branch = *release
+[submodule "gadget2to3"]
+	path = gadget2to3
+	url = https://github.com/gadget-framework/gadget2to3
 [submodule "gadget3"]
 	path = gadget3
 	url = https://github.com/gadget-framework/gadget3
+	branch = *release
+[submodule "gadgetplots"]
+	path = gadgetplots
+	url = https://github.com/gadget-framework/gadgetplots
+[submodule "gadgetutils"]
+	path = gadgetutils
+	url = https://github.com/gadget-framework/gadgetutils
+[submodule "mfdb"]
+	path = mfdb
+	url = https://github.com/gadget-framework/mfdb
+	branch = *release

@@ -1,0 +1,14 @@
+[
+  {
+    "package": "gadget2",
+    "releasetag": true
+  },
+  {
+    "package": "gadget3",
+    "releasetag": true
+  },
+  {
+    "package": "mfdb",
+    "releasetag": true
+  }
+]
