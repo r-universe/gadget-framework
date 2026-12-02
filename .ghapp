@@ -6,5 +6,5 @@
     "metadata": "read",
     "statuses": "write"
   },
-  "repositories": ["gadget-framework.r-universe.dev"]
+  "repositories": ["rgadget", "mfdb", "gadget2", "gadget3", "gadgetutils", "gadget2to3", "gadgetplots", "gadget-framework.r-universe.dev"]
 }
